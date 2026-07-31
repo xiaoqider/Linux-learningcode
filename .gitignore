@@ -1,0 +1,51 @@
+# 编译生成文件
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+
+# 可执行文件（无后缀也可能）
+a.out
+
+# 静态库
+*.a
+*.lib
+
+# 调试信息
+*.dSYM/
+*.pdb
+
+# CMake生成文件
+build/
+cmake-build-*/
+
+# VS Code配置
+.vscode/
+
+# Visual Studio配置
+.vs/
+*.suo
+
+# CLion配置
+.idea/
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 测试缓存
+.cache/
+
+# Python（如果以后用）
+__pycache__/
+*.pyc
+
+# Matlab生成文件
+*.asv
